@@ -2,6 +2,10 @@
 
 A FastAPI-based user authentication system that uses iris biometric recognition through the **IriShield USB MK 2120U** device. The system provides secure user authentication by capturing and matching iris patterns, with data stored in MongoDB.
 
+## 🚀 Quick Start
+
+**New to this project?** Check out the [Quick Start Guide](QUICKSTART.md) to get up and running in minutes!
+
 ## Features
 
 - 🔐 **Iris-based Authentication**: Secure biometric authentication using iris patterns
